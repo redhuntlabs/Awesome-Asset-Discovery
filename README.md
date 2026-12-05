@@ -67,6 +67,7 @@ Through this repository, we want to put out a list of curated resources which he
 - [Project Sonar](https://opendata.rapid7.com/sonar.rdns_v2/): Reverse DNS Data 
 - [GoBuster](https://github.com/OJ/gobuster): Directory/File, DNS and VHost busting tool written in Go
 - [Bluto](https://github.com/darryllane/Bluto): Recon, Subdomain Bruting, Zone Transfers
+- [Subdomain Finder MCP](https://github.com/theluckystrike/subdomain-finder-mcp): Passive subdomain enumeration from Certificate Transparency logs, DNS resolution, and attack surface summaries over Model Context Protocol without API keys
 
 ## [↑](#contents)Email Discovery
 
