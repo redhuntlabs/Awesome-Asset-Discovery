@@ -118,6 +118,7 @@ Through this repository, we want to put out a list of curated resources which he
 - [Companieshouse](https://beta.companieshouse.gov.uk/): United Kingdom's registrar of companies 
 - [OverSeas Registries](https://www.gov.uk/government/publications/overseas-registries/overseas-registries): List of company registries located around the world 
 - [Opencorporates](https://opencorporates.com): Open database of companies in the world 
+- [SpecStream](https://specstream.ai): Live web search, extraction, and 887M+ public register entity lookup API covering companies, domains, sanctions, and official records with source URLs.
 
 ## [↑](#contents)Internet Survey Data
 
