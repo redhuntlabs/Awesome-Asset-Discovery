@@ -84,6 +84,7 @@ Through this repository, we want to put out a list of curated resources which he
 - [Masscan](https://github.com/robertdavidgraham/masscan): An asynchronously TCP port scanner  
 - [ZMapv6](https://github.com/tumi8/zmap): A modified version of Zmap with IPv6 support.  
 - [Nmap](https://nmap.org/): A free and open source utility for network discovery. The most popular port scanner. 
+- [OTserver Otter](https://github.com/OTserverOtter/OTserver-otter): Read-only OT discovery tool for Windows and Linux (CLI and GUI). Collects device identity, firmware, interface, and topology data using ARP, PROFINET (DCP and PNIO), S7, EtherNet/IP, BACnet, Omron FINS, Beckhoff ADS, Niagara Fox, DNP3, IEC 61850, Modbus TCP, OPC UA, SNMP, LLDP, CDP, NetBIOS, SMB, RPC, and HTTP/HTTPS. Scan results export as JSON and can be imported into [OTserver](https://github.com/OTserverOtter/OTserver) for asset management and vulnerability matching.
 
 ## [↑](#contents)Business Communication Infrastructure Discovery
 
